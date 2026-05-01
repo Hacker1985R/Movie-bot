@@ -11,8 +11,8 @@ import difflib # Matches dhundhne ke liye
 AUTO_DELETE_SECONDS = 120  # 2 minutes
 
 # --- DETAILS (Secrets se load — code me visible nahi) ---
-API_TOKEN = os.environ.get("BOT_TOKEN", "")
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "0"))
+API_TOKEN = os.environ.get("8719355883:AAHleCpsO6J1bop20GYSl8Q9S80hNs9PePo", "")
+ADMIN_ID = int(os.environ.get("5853568437", "0"))
 
 if not API_TOKEN or not ADMIN_ID:
     raise RuntimeError(
